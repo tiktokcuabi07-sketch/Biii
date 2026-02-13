@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lì Xì Bii - 07 🧧</title>
+  <style>
+    body{margin:0;height:100vh;background:#000;font-family:system-ui;color:#fff;overflow:hidden;display:flex;justify-content:center;align-items:center;position:relative}
+    .container{text-align:center;background:rgba(20,20,20,0.85);backdrop-filter:blur(15px);border-radius:24px;padding:45px;max-width:90%;border:4px solid #c8102e;box-shadow:0 15px 60px rgba(200,16,46,0.6);z-index:2}
+    .logo{font-size:3.5rem;color:#ffd700;margin:20px 0;text-shadow:0 0 20px #c8102e;font-weight:bold}
+    h1{font-size:2.6rem;color:#ffd700;margin:15px 0;text-shadow:0 0 15px #c8102e}
+    .qr-section{display:flex;justify-content:center;gap:35px;margin:35px 0;flex-wrap:wrap}
+    .qr-box{background:rgba(255,255,255,0.95);padding:18px;border-radius:16px;width:220px;box-shadow:0 8px 25px rgba(200,16,46,0.4);color:#c8102e;border:2px solid #c8102e}
+    .qr-box img{width:180px;height:180px;border-radius:10px;border:4px solid #c8102e}
+    .qr-box h3{font-size:1.5rem;margin:8px 0}
+    .qr-box p{font-size:0.95rem;color:#444}
+    .confetti{position:fixed;top:0;left:0;width:100%;height:100%;pointer-events:none;z-index:1}
+    .particle{position:absolute;border-radius:50%;animation:fall 8s linear infinite}
+    @keyframes fall{0%{transform:translateY(-10vh)rotate(0deg);opacity:1}100%{transform:translateY(110vh)rotate(720deg);opacity:0}}
+  </style>
+</head>
+<body>
+  <div class="confetti" id="confetti"></div>
+
+  <div class="container">
+    <div class="logo">Bii - 07</div>
+    <h1>Chúc năm mới phát tài! Lì xì Bii đi nào 🧧💰</h1>
+    
+    <div class="qr-section">
+      <div class="qr-box">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=https://me.momo.vn/0123456789" alt="QR Momo">
+        <h3>Momo / Không Nhớ</h3>
+        <p>Quẹt nhanh tay nhé! 🤑</p>
+      </div>
+      <div class="qr-box">
+        <img src="https://api.qrserver.com/v1/create-qr-code/?size=180x180&data=STK:không nhớ%20-%20BII%2007%20-%20không biết" alt="QR Ngân hàng">
+        <h3>Ngân hàng</h3>
+        <p>Nhớ ghi lời chúc cho Bii nha ❤️</p>
+      </div>
+    </div>
+
+    <p>Lì xì càng to, Bii càng yêu mọi người nhiều hơn! 🎉</p>
+  </div>
+
+  <script>
+    function c(){const p=document.createElement("div");p.className="particle";p.style.left=Math.random()*100+"%";p.style.width=p.style.height=(Math.random()*10+6)+"px";p.style.background=["#ffd700","#c8102e","#ffffff","#ff4500"][Math.floor(Math.random()*4)];p.style.animationDuration=(Math.random()*5+6)+"s";document.getElementById("confetti").appendChild(p);setTimeout(()=>p.remove(),10000)}
+    setInterval(c,300);
+  </script>
+</body>
+</html>
